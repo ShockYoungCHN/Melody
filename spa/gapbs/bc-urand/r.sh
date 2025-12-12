@@ -1,0 +1,1 @@
+sudo /users/samuraiy/Melody/spa/linux/tools/perf/perf stat -e instructions,cycles,CPU_CLK_UNHALTED.THREAD,CYCLE_ACTIVITY.STALLS_L3_MISS,OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_DATA_RD,OFFCORE_REQUESTS_OUTSTANDING.DEMAND_DATA_RD,OFFCORE_REQUESTS.DEMAND_DATA_RD -o /users/samuraiy/Melody/spa/gapbs/rst/bc-urand/L0-1.data  numactl --cpunodebind 0 --membind 1 -- bash cmd.sh

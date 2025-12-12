@@ -212,10 +212,10 @@ celerybeat.pid
 .env
 .venv
 env/
-venv/
+virtualenv/
 ENV/
 env.bak/
-venv.bak/
+virtualenv.bak/
 
 # Spyder project settings
 .spyderproject
@@ -276,3 +276,13 @@ cython_debug/
 
 mio/*.txt
 spa/rst
+
+# --- Melody Project Data ---
+results_ts/
+collection_data/
+*.csv
+spa/proc/out/
+*.png
+*.svg
+myenv/
+model.joblib

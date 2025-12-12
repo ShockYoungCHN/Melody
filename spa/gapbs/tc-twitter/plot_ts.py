@@ -293,3 +293,20 @@ plt.savefig(OUTPUT_PLOT)
 print(f"Plot saved to {OUTPUT_PLOT}")
 
 df_analysis.to_csv('results_ts/remote_processed.csv')
+
+# --- Calculate and Print R2 Scores ---
+print("\n=== Model Performance (R2 Score) ===")
+# Filter out NaN values for metric calculation
+clean_df = df_analysis.dropna(subset=['Actual_Slowdown', 'P', 'AOL_Pred', 'Heuristic_Pred'])
+
+r2_p = r2_score(clean_df['Actual_Slowdown'], clean_df['P'])
+r2_aol = r2_score(clean_df['Actual_Slowdown'], clean_df['AOL_Pred'])
+r2_heur = r2_score(clean_df['Actual_Slowdown'], clean_df['Heuristic_Pred'])
+
+print(f"Base Predictor (P):   {r2_p:.4f}")
+print(f"AOL Predictor:        {r2_aol:.4f}")
+print(f"Heuristic LowerBound: {r2_heur:.4f}")
+if 'ML_Pred' in clean_df.columns:
+    # Re-calculate loaded model R2 on clean data
+    r2_ml = r2_score(clean_df['Actual_Slowdown'], clean_df['ML_Pred'])
+    print(f"Loaded ML Model:      {r2_ml:.4f}")
