@@ -1,0 +1,12 @@
+[INFO] start 2026-04-28T17:07:50-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/sssp-road
+[INFO] cmd: bash cmd.sh
+Read Time:           7.22135
+Graph has 23947347 nodes and 57708624 directed edges for degree: 2
+Trial Time:          88.00616
+Trial Time:          89.51256
+Average Time:        88.75936
+Warning:
+3417 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-road/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T17:11:11-05:00 samples=302938 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-road/pebs_allloads_heatmap.png

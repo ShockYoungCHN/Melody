@@ -1,0 +1,42 @@
+[INFO] start 2026-04-28T16:05:11-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/bc-road
+[INFO] cmd: bash cmd.sh
+Read Time:           4.22636
+Graph has 23947347 nodes and 57708624 directed edges for degree: 2
+Trial Time:          2.79675
+Trial Time:          2.79542
+Trial Time:          2.83355
+Trial Time:          2.80993
+Trial Time:          2.81429
+Trial Time:          2.80395
+Trial Time:          2.82929
+Trial Time:          2.82239
+Trial Time:          2.80790
+Trial Time:          2.77841
+Trial Time:          2.79434
+Trial Time:          2.79969
+Trial Time:          2.78948
+Trial Time:          2.80496
+Trial Time:          2.81922
+Trial Time:          2.79614
+Trial Time:          2.81410
+Trial Time:          2.78735
+Trial Time:          2.79893
+Trial Time:          2.79939
+Trial Time:          2.80228
+Trial Time:          2.78796
+Trial Time:          2.79227
+Trial Time:          2.83216
+Trial Time:          2.81689
+Trial Time:          2.80959
+Trial Time:          2.80174
+Trial Time:          2.81257
+Trial Time:          2.79625
+Trial Time:          2.81358
+Trial Time:          2.82213
+Trial Time:          2.83218
+Average Time:        2.80672
+Warning:
+18303 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-road/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T16:07:01-05:00 samples=727395 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-road/pebs_allloads_heatmap.png

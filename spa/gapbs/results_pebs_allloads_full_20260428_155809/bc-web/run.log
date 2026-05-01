@@ -1,0 +1,26 @@
+[INFO] start 2026-04-28T16:14:22-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/bc-web
+[INFO] cmd: bash cmd.sh
+Read Time:           84.51673
+Graph has 50636151 nodes and 1930292948 directed edges for degree: 38
+Trial Time:          13.24827
+Trial Time:          10.24573
+Trial Time:          13.23798
+Trial Time:          10.19418
+Trial Time:          10.25903
+Trial Time:          13.26780
+Trial Time:          13.26213
+Trial Time:          13.28203
+Trial Time:          13.19327
+Trial Time:          13.17626
+Trial Time:          10.22539
+Trial Time:          13.23202
+Trial Time:          13.18409
+Trial Time:          10.25723
+Trial Time:          13.20337
+Trial Time:          13.31412
+Average Time:        12.29893
+Warning:
+157920 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-web/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T16:20:09-05:00 samples=3577350 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-web/pebs_allloads_heatmap.png

@@ -1,0 +1,18 @@
+[INFO] start 2026-04-28T17:02:30-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/sssp-kron
+[INFO] cmd: bash cmd.sh
+Read Time:           205.01668
+Graph has 134217728 nodes and 2111632379 undirected edges for degree: 15
+Trial Time:          10.90168
+Trial Time:          10.93588
+Trial Time:          10.57221
+Trial Time:          10.57670
+Trial Time:          10.82811
+Trial Time:          10.76169
+Trial Time:          11.00437
+Trial Time:          10.52895
+Average Time:        10.76370
+Warning:
+3594 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-kron/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T17:07:50-05:00 samples=1209414 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-kron/pebs_allloads_heatmap.png

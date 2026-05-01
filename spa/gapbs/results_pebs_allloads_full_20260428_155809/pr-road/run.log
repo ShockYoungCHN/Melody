@@ -1,0 +1,42 @@
+[INFO] start 2026-04-28T16:49:54-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/pr-road
+[INFO] cmd: bash cmd.sh
+Read Time:           0.40270
+Graph has 23947347 nodes and 57708624 directed edges for degree: 2
+Trial Time:          0.79129
+Trial Time:          0.79070
+Trial Time:          0.79081
+Trial Time:          0.79003
+Trial Time:          0.79052
+Trial Time:          0.79077
+Trial Time:          0.79041
+Trial Time:          0.78929
+Trial Time:          0.79057
+Trial Time:          0.79064
+Trial Time:          0.79084
+Trial Time:          0.78999
+Trial Time:          0.79012
+Trial Time:          0.78974
+Trial Time:          0.79111
+Trial Time:          0.78993
+Trial Time:          0.79027
+Trial Time:          0.78988
+Trial Time:          0.79045
+Trial Time:          0.78963
+Trial Time:          0.78936
+Trial Time:          0.79009
+Trial Time:          0.79058
+Trial Time:          0.79021
+Trial Time:          0.79013
+Trial Time:          0.79137
+Trial Time:          0.79080
+Trial Time:          0.79219
+Trial Time:          0.79066
+Trial Time:          0.79126
+Trial Time:          0.78902
+Trial Time:          0.78938
+Average Time:        0.79038
+Warning:
+31015 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-road/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T16:50:35-05:00 samples=687434 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-road/pebs_allloads_heatmap.png

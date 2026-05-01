@@ -1,0 +1,64 @@
+[INFO] OUT_ROOT=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809
+[INFO] PERF_BIN=/usr/lib/linux-tools-6.8.0-101/perf
+[INFO] bucket_shift=21 bin_ms=100 top_k_buckets=5000 cmap=hot
+[INFO] === bc-kron ===
+[INFO] ok bc-kron -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-kron/pebs_allloads_heatmap.png (samples~2539569)
+[INFO] === bc-road ===
+[INFO] ok bc-road -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-road/pebs_allloads_heatmap.png (samples~727395)
+[INFO] === bc-twitter ===
+[INFO] ok bc-twitter -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-twitter/pebs_allloads_heatmap.png (samples~1896970)
+[INFO] === bc-urand ===
+[INFO] ok bc-urand -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-urand/pebs_allloads_heatmap.png (samples~716566)
+[INFO] === bc-web ===
+[INFO] ok bc-web -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bc-web/pebs_allloads_heatmap.png (samples~3577350)
+[INFO] === bfs-kron ===
+[INFO] ok bfs-kron -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bfs-kron/pebs_allloads_heatmap.png (samples~1710354)
+[INFO] === bfs-road ===
+[INFO] ok bfs-road -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bfs-road/pebs_allloads_heatmap.png (samples~1050430)
+[INFO] === bfs-twitter ===
+[INFO] ok bfs-twitter -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bfs-twitter/pebs_allloads_heatmap.png (samples~2086133)
+[INFO] === bfs-urand ===
+[INFO] ok bfs-urand -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bfs-urand/pebs_allloads_heatmap.png (samples~1025792)
+[INFO] === bfs-web ===
+[INFO] ok bfs-web -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/bfs-web/pebs_allloads_heatmap.png (samples~5424972)
+[INFO] === cc-kron ===
+[INFO] ok cc-kron -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/cc-kron/pebs_allloads_heatmap.png (samples~620508)
+[INFO] === cc-road ===
+[INFO] ok cc-road -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/cc-road/pebs_allloads_heatmap.png (samples~2715315)
+[INFO] === cc-twitter ===
+[INFO] ok cc-twitter -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/cc-twitter/pebs_allloads_heatmap.png (samples~1600829)
+[INFO] === cc-urand ===
+[INFO] ok cc-urand -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/cc-urand/pebs_allloads_heatmap.png (samples~544110)
+[INFO] === cc-web ===
+[INFO] ok cc-web -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/cc-web/pebs_allloads_heatmap.png (samples~4747534)
+[INFO] === pr-kron ===
+[INFO] ok pr-kron -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-kron/pebs_allloads_heatmap.png (samples~927053)
+[INFO] === pr-road ===
+[INFO] ok pr-road -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-road/pebs_allloads_heatmap.png (samples~687434)
+[INFO] === pr-twitter ===
+[INFO] ok pr-twitter -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-twitter/pebs_allloads_heatmap.png (samples~2747131)
+[INFO] === pr-urand ===
+[INFO] ok pr-urand -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-urand/pebs_allloads_heatmap.png (samples~756732)
+[INFO] === pr-web ===
+[INFO] ok pr-web -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/pr-web/pebs_allloads_heatmap.png (samples~6276228)
+[INFO] === sssp-kron ===
+[INFO] ok sssp-kron -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-kron/pebs_allloads_heatmap.png (samples~1209414)
+[INFO] === sssp-road ===
+[INFO] ok sssp-road -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-road/pebs_allloads_heatmap.png (samples~302938)
+[INFO] === sssp-twitter ===
+[INFO] ok sssp-twitter -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-twitter/pebs_allloads_heatmap.png (samples~3068424)
+[INFO] === sssp-urand ===
+[INFO] ok sssp-urand -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-urand/pebs_allloads_heatmap.png (samples~1327110)
+[INFO] === sssp-web ===
+[INFO] ok sssp-web -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-web/pebs_allloads_heatmap.png (samples~3410471)
+[INFO] === tc-kron ===
+[INFO] ok tc-kron -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-kron/pebs_allloads_heatmap.png (samples~21062512)
+[INFO] === tc-road ===
+[INFO] ok tc-road -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-road/pebs_allloads_heatmap.png (samples~1303995)
+[INFO] === tc-twitter ===
+[INFO] ok tc-twitter -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-twitter/pebs_allloads_heatmap.png (samples~3637198)
+[INFO] === tc-urand ===
+[INFO] ok tc-urand -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-urand/pebs_allloads_heatmap.png (samples~1215871)
+[INFO] === tc-web ===
+[INFO] ok tc-web -> /users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-web/pebs_allloads_heatmap.png (samples~5947694)
+[INFO] done. failed_count=0

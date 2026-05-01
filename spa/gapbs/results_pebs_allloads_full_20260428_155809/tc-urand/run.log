@@ -1,0 +1,13 @@
+[INFO] start 2026-04-28T18:13:14-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/tc-urand
+[INFO] cmd: bash cmd.sh
+Read Time:           8.83438
+Graph has 134217728 nodes and 2147483394 undirected edges for degree: 15
+Trial Time:          83.42553
+Trial Time:          83.41387
+Trial Time:          83.42845
+Average Time:        83.42262
+Warning:
+46102 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-urand/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T18:18:01-05:00 samples=1215871 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/tc-urand/pebs_allloads_heatmap.png

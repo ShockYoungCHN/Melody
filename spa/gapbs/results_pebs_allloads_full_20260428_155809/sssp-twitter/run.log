@@ -1,0 +1,74 @@
+[INFO] start 2026-04-28T17:11:11-05:00
+[INFO] pwd=/users/samuraiy/melody/spa/gapbs/sssp-twitter
+[INFO] cmd: bash cmd.sh
+Read Time:           135.71721
+Graph has 61578415 nodes and 1468364884 directed edges for degree: 23
+Trial Time:          4.09600
+Trial Time:          4.14079
+Trial Time:          4.08363
+Trial Time:          4.06868
+Trial Time:          4.06674
+Trial Time:          4.08822
+Trial Time:          4.13227
+Trial Time:          4.09703
+Trial Time:          4.12990
+Trial Time:          4.08472
+Trial Time:          4.13167
+Trial Time:          4.04277
+Trial Time:          3.98876
+Trial Time:          4.07367
+Trial Time:          4.07051
+Trial Time:          4.07767
+Trial Time:          4.09032
+Trial Time:          4.05803
+Trial Time:          4.07451
+Trial Time:          4.03914
+Trial Time:          4.06024
+Trial Time:          4.04938
+Trial Time:          4.08092
+Trial Time:          3.99717
+Trial Time:          4.04766
+Trial Time:          4.10154
+Trial Time:          4.09057
+Trial Time:          4.00005
+Trial Time:          4.11320
+Trial Time:          4.05822
+Trial Time:          4.12381
+Trial Time:          4.08331
+Trial Time:          4.12707
+Trial Time:          4.15023
+Trial Time:          4.05636
+Trial Time:          4.07561
+Trial Time:          4.11462
+Trial Time:          4.13086
+Trial Time:          4.04674
+Trial Time:          4.13793
+Trial Time:          4.08483
+Trial Time:          4.13550
+Trial Time:          4.05331
+Trial Time:          4.10678
+Trial Time:          4.12951
+Trial Time:          4.14019
+Trial Time:          4.07546
+Trial Time:          4.04731
+Trial Time:          4.07926
+Trial Time:          4.04045
+Trial Time:          4.08011
+Trial Time:          4.06946
+Trial Time:          4.05683
+Trial Time:          4.06091
+Trial Time:          4.09990
+Trial Time:          4.01093
+Trial Time:          4.07471
+Trial Time:          4.01549
+Trial Time:          4.16329
+Trial Time:          4.05550
+Trial Time:          4.09161
+Trial Time:          4.04674
+Trial Time:          4.05747
+Trial Time:          4.09026
+Average Time:        4.08041
+Warning:
+49360 out of order events recorded.
+/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-twitter/pebs_allloads_heatmap.png
+[INFO] done 2026-04-28T17:18:47-05:00 samples=3068424 heatmap=/users/samuraiy/melody/spa/gapbs/results_pebs_allloads_full_20260428_155809/sssp-twitter/pebs_allloads_heatmap.png
