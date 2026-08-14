@@ -276,3 +276,4 @@ cython_debug/
 
 mio/*.txt
 spa/rst
+spa/linux/
