@@ -31,7 +31,8 @@ else
 fi
 
 cd "${SRC_DIR}/tools/perf"
-make -j"$(nproc)"
+# GCC 14 on Noble treats epoll_pwait(NULL) in tests/bpf.c as -Werror=nonnull.
+make -j"$(nproc)" WERROR=0
 cd "${ROOT_DIR}"
 echo "==> perf: ${ROOT_DIR}/${SRC_DIR}/tools/perf/perf"
 "${SRC_DIR}/tools/perf/perf" --version
