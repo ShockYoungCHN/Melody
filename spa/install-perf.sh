@@ -1,20 +1,37 @@
 #!/bin/bash
+# Build userspace perf from Linux v6.3 (same tag as the PACT kernel).
+# Do NOT clone torvalds/master: newer perf needs a newer libcapstone than Noble
+# ships, and diverges from the PACT 6.3 PMU/PEBS ABI.
 set -euo pipefail
 
 LOGF=log
 ROOT_DIR="$PWD"
 SRC_DIR="linux"
+PERF_TAG="${PERF_LINUX_TAG:-v6.3}"
 
 sudo apt-get update -y
 sudo apt-get install -y build-essential flex bison pkg-config \
-  libelf-dev libdw-dev libnuma-dev zlib1g-dev libunwind-dev \
+  libelf-dev libdw-dev libnuma-dev zlib1g-dev libunwind-dev
 
-sudo apt install -y libtraceevent-dev libdebuginfod-dev libslang2-dev \
+sudo apt-get install -y libtraceevent-dev libdebuginfod-dev libslang2-dev \
   clang libbabeltrace-dev libcapstone-dev libssl-dev
 
-git clone --depth 1 https://github.com/torvalds/linux.git
+if [ -d "${SRC_DIR}/.git" ]; then
+  cur="$(git -C "${SRC_DIR}" describe --tags --exact-match 2>/dev/null || true)"
+  if [ "${cur}" != "${PERF_TAG}" ]; then
+    echo "ERROR: ${SRC_DIR} exists but is not ${PERF_TAG} (got '${cur:-unknown}')." >&2
+    echo "       rm -rf ${SRC_DIR} and re-run, or set PERF_LINUX_TAG." >&2
+    exit 1
+  fi
+  echo "==> Reusing existing ${SRC_DIR} at ${PERF_TAG}"
+else
+  echo "==> Cloning Linux ${PERF_TAG} (shallow)..."
+  git clone --depth=1 --branch "${PERF_TAG}" \
+    https://github.com/torvalds/linux.git "${SRC_DIR}"
+fi
 
-# compile perf
 cd "${SRC_DIR}/tools/perf"
 make -j"$(nproc)"
 cd "${ROOT_DIR}"
+echo "==> perf: ${ROOT_DIR}/${SRC_DIR}/tools/perf/perf"
+"${SRC_DIR}/tools/perf/perf" --version
